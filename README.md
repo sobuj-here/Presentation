@@ -1,96 +1,54 @@
-<div align="center">
+# Mathematics Presentations
 
-# 📐 Mathematics Academic Presentations
-**A curated collection of undergraduate and research-level seminar presentations on core topics in Mathematics, Mathematical Physics, and Fluid Dynamics.**
+This repository holds PowerPoint (`.pptx`) slide decks on applied mathematics, analysis, and fluid dynamics. Each presentation covers core definitions, derivations, and worked examples for classwork and study.
 
-<br/>
+## Presentations
 
-[![Subject](https://img.shields.io/badge/Discipline-Mathematics-005BBB?style=for-the-badge&logo=google&logoColor=white)](https://github.com/sobuj-here/Presentation)
-[![Format](https://img.shields.io/badge/Format-PowerPoint%20(.pptx)-D24726?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)](https://github.com/sobuj-here/Presentation)
-[![Topics](https://img.shields.io/badge/Topics-Analysis%20%7C%20PDEs%20%7C%20Fluids%20%7C%20Methods-107C41?style=for-the-badge)](https://github.com/sobuj-here/Presentation)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
+| Title | Slides | File | Download |
+| :--- | :---: | :--- | :--- |
+| Boundary Layer in Fluid Dynamics | 7 | [`Boundary Layer in Fluid Dynamics.pptx`](Boundary%20Layer%20in%20Fluid%20Dynamics.pptx) | [Download](https://github.com/sobuj-here/Presentation/raw/main/Boundary%20Layer%20in%20Fluid%20Dynamics.pptx) |
+| Complex Analysis | 33 | [`Complex Analysis Presentation.pptx`](Complex%20Analysis%20Presentation.pptx) | [Download](https://github.com/sobuj-here/Presentation/raw/main/Complex%20Analysis%20Presentation.pptx) |
+| Mathematical Methods | 22 | [`Mathematical Methods Presentation.pptx`](Mathematical%20Methods%20Presentation.pptx) | [Download](https://github.com/sobuj-here/Presentation/raw/main/Mathematical%20Methods%20Presentation.pptx) |
+| Mathematical Modeling of Engineering Problems | 26 | [`Mathemetical Modeling of Engineering Problems (embeded).pptx`](Mathemetical%20Modeling%20of%20Engineering%20Problems%20(embeded).pptx) | [Download](https://github.com/sobuj-here/Presentation/raw/main/Mathemetical%20Modeling%20of%20Engineering%20Problems%20(embeded).pptx) |
+| Partial Differential Equations (PDEs) | 17 | [`Partial Differential Equations (Embeded).pptx`](Partial%20Differential%20Equations%20(Embeded).pptx) | [Download](https://github.com/sobuj-here/Presentation/raw/main/Partial%20Differential%20Equations%20(Embeded).pptx) |
 
-</div>
+## Topics Covered
 
----
+### Boundary Layer in Fluid Dynamics
+- Definition of the boundary layer and the balance between viscous and inertia forces near a solid surface
+- Velocity transition from zero at the wall to the free-stream velocity
+- Displacement, momentum, and energy thickness
 
-## 📖 Overview
+### Complex Analysis
+- Complex numbers, properties, and geometric representation on the Argand plane
+- Complex functions, limits, differentiability, Cauchy-Riemann equations, analytic and harmonic functions
+- Contour integration, Cauchy's theorem, and Cauchy's integral formula with examples
+- Zeros, poles, isolated singularities, Cauchy's residue theorem, and Taylor/Laurent series
 
-This repository houses comprehensive, structured presentation slide decks designed for academic seminars, advanced coursework, and independent mathematical study. Each slide deck is prepared with formal mathematical definitions, theorems, derivation outlines, and physical/geometrical interpretations.
+### Mathematical Methods
+- Inner product of functions, norm, weight functions, orthogonal and orthonormal function sets
+- Self-adjoint operators, eigenvalues, and eigenfunctions
+- Laplace transforms, the second shifting property, and inverse Laplace transforms using convolution
+- Fourier series and how it compares to the Laplace transform
 
----
+### Mathematical Modeling of Engineering Problems
+- Solving second-order PDEs using Monge's method, including the derivation of Monge's subsidiary equations
+- Differential operator methods for higher-order linear PDEs with constant coefficients and particular integral rules
+- Boundary value problems for the 1D wave equation via separation of variables and Fourier series
+- Damped mechanical vibrations (underdamped, critically damped, and overdamped systems) with a mass-spring-damper example
+- Unit step (Heaviside) and Dirac delta functions, their Laplace transforms, and the sifting property
+- Fourier transform, inverse transform, basic properties, and the frequency shifting property
 
-## 📚 Presentation Catalog
+### Partial Differential Equations (PDEs)
+- Definitions, linearity, homogeneous vs. non-homogeneous equations, and formulation of PDEs
+- First-order linear and non-linear PDEs, including Charpit's method
+- Higher-order homogeneous, non-homogeneous, and Cauchy-Euler variable-coefficient PDEs
+- Boundary value problems solved with the Laplace transform
 
-| Presentation Title | Topic / Discipline | File | Direct Download |
-| :--- | :--- | :--- | :--- |
-| **Boundary Layer in Fluid Dynamics** | Fluid Dynamics & Aerodynamics | [`Boundary Layer in Fluid Dynamics.pptx`](Boundary%20Layer%20in%20Fluid%20Dynamics.pptx) | [📥 Download](https://github.com/sobuj-here/Presentation/raw/main/Boundary%20Layer%20in%20Fluid%20Dynamics.pptx) |
-| **Complex Analysis** | Pure Analysis & Function Theory | [`Complex Analysis Presentation.pptx`](Complex%20Analysis%20Presentation.pptx) | [📥 Download](https://github.com/sobuj-here/Presentation/raw/main/Complex%20Analysis%20Presentation.pptx) |
-| **Mathematical Methods** | Mathematical Physics & Transforms | [`Mathematical Methods Presentation.pptx`](Mathematical%20Methods%20Presentation.pptx) | [📥 Download](https://github.com/sobuj-here/Presentation/raw/main/Mathematical%20Methods%20Presentation.pptx) |
-| **Partial Differential Equations (PDEs)** | Applied & Classical Analysis | [`Partial Differential Equations (Embeded).pptx`](Partial%20Differential%20Equations%20(Embeded).pptx) | [📥 Download](https://github.com/sobuj-here/Presentation/raw/main/Partial%20Differential%20Equations%20(Embeded).pptx) |
+## Viewing the Slides
 
----
+You can open any `.pptx` file in Microsoft PowerPoint, Google Slides, LibreOffice Impress, or Apple Keynote. The files marked with `(embeded)` / `(Embeded)` include embedded fonts so mathematical symbols render properly across devices.
 
-## 🔍 Detailed Topic Breakdown
+## License
 
-### 1. 🌊 Boundary Layer in Fluid Dynamics
-*Focus: Viscous flow behavior, asymptotic approximations, and aerodynamics.*
-- **Historical Background:** Ludwig Prandtl's boundary layer hypothesis (1904) and high Reynolds number flow regimes.
-- **Navier-Stokes Simplification:** Order-of-magnitude analysis reducing full Navier-Stokes equations to Prandtl's boundary layer equations.
-- **Flow Characteristics:** Laminar vs. turbulent boundary layer growth, velocity profiles, and wall shear stress.
-- **Characteristic Thicknesses:** Nominal thickness ($\delta$), displacement thickness ($\delta^*$), momentum thickness ($	heta$), and energy thickness.
-- **Flow Separation & Aerodynamics:** Adverse pressure gradients, boundary layer separation, wake formation, and drag reduction principles.
-
-### 2. 🔬 Complex Analysis
-*Focus: Holomorphic functions, contour integration, and residue calculus.*
-- **Analytic Functions:** Complex differentiability, Cauchy-Riemann equations in Cartesian and polar coordinates, harmonic conjugates.
-- **Complex Integration:** Line integrals along smooth curves, Jordan Curve Theorem, and Cauchy-Goursat Theorem.
-- **Integral Formulas:** Cauchy's Integral Formula and Cauchy's differentiation formula for higher-order derivatives.
-- **Series Expansions:** Taylor series representation of analytic functions and Laurent series expansions in annular domains.
-- **Singularities & Residues:** Classification of isolated singularities (removable, poles, essential) and evaluating real definite integrals using the Residue Theorem.
-
-### 3. ⚙️ Mathematical Methods
-*Focus: Analytical techniques for solving mathematical physics boundary value problems.*
-- **Integral Transforms:**
-  - Laplace Transforms: Properties, convolution theorem, Dirac delta, and solving linear initial-value ODE systems.
-  - Fourier Transforms: Fourier integral representation, sine and cosine transforms, frequency domain filtering.
-- **Special Functions:** Gamma and Beta functions, Bessel functions ($J_n, Y_n$), Legendre polynomials ($P_n(x)$), and generating functions.
-- **Sturm-Liouville Theory:** Self-adjoint differential operators, eigenvalue problems, and generalized orthogonal function expansions.
-- **Green's Function Technique:** Constructing fundamental solutions for non-homogeneous boundary value problems.
-
-### 4. 📈 Partial Differential Equations (PDEs)
-*Focus: Second-order linear equations and classic boundary value formulations.*
-- **Classification of Second-Order PDEs:**
-  - **Elliptic:** Laplace and Poisson Equations (equilibrium, potential theory).
-  - **Parabolic:** Heat and Diffusion Equation (time-dependent dissipation).
-  - **Hyperbolic:** Wave Equation (propagation and vibrations).
-- **Separation of Variables:** Complete derivation process for 1D and 2D homogeneous boundary value problems.
-- **Fourier Series Application:** Matching orthogonal series solutions with initial and boundary Dirichlet/Neumann conditions.
-- **D'Alembert's Solution:** Characteristic coordinates and traveling wave solutions for the 1D wave equation.
-
----
-
-## 💻 How to View the Presentations
-
-These slide decks are formatted in standard Microsoft PowerPoint (`.pptx`) and can be viewed or edited using:
-- **Microsoft PowerPoint** (2016, 2019, 2021, Microsoft 365, PowerPoint for Web)
-- **Google Slides** (File ➔ Open ➔ Upload)
-- **LibreOffice Impress** / **Apache OpenOffice**
-- **Apple Keynote** (Mac / iOS)
-
----
-
-## 📄 License & Academic Usage
-
-This repository and its presentation materials are distributed under the **[MIT License](LICENSE)**.
-
-- **For Students & Researchers:** You are free to view, study, download, and reference these materials for academic learning, seminars, and thesis preparation.
-- **Attribution:** If utilizing these slides or diagrams in your own academic presentations, attribution is appreciated.
-
----
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-sobuj--here-181717?style=flat&logo=github)](https://github.com/sobuj-here)
-
-</div>
+Released under the [MIT License](LICENSE).
